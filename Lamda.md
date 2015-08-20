@@ -41,3 +41,25 @@ Ejemplo: String in - boolean out
 
 Ejemplos
 
+``` java
+public class ModifyList {
+    public static void main(String[] args) {
+        String[] names = {"Ned", "Fred", "Jessie", "Alice", "Rick"};
+        List<String> myList = new ArrayList(Arrays.asList(names));
+
+        myList.removeIf(s -> s.equals("Alice"));
+        System.out.println("myList: " + myList+ " \nsize: "+myList.size());
+         
+        myList.removeIf(s ->s.length()>5);
+        System.out.println("myList: " + myList);
+   }
+}
+```
+
+Salida
+
+``` java
+myList: [Ned, Fred, Jessie, Rick] 
+size: 4
+myList: [Ned, Fred, Rick]
+```
