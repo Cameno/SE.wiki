@@ -1,7 +1,7 @@
 Las expresiones lambda son como los métodos utilizados como argumento para otro método. Tienen todo lo que un método tiene:
-*Los parámetros de entrada
-*Un cuerpo de método
-*Un valor de retorno
+* Los parámetros de entrada
+* Un cuerpo de método
+* Un valor de retorno
 
 ### Las API mejoradas que utilizan Lambda
 
